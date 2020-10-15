@@ -22,4 +22,6 @@ If we condition <img src="https://latex.codecogs.com/svg.latex?P"> on this, the 
 <img src="https://latex.codecogs.com/svg.latex?Q(t|T)=\begin{cases}\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(T\right)\right)\right)}&\text{if}~t%3CT-t_0\\1&\text{otherwise}\end{cases}">
 
 ## Sampling
-A sample from this distribution can be taken by sampling a value <img src="https://latex.codecogs.com/svg.latex?U"> from the uniform distribution on <img src="https://latex.codecogs.com/svg.latex?\left[0,1\right]">, and then solving <img src="https://latex.codecogs.com/svg.latex?Q(t)=U"> for <img src="https://latex.codecogs.com/svg.latex?t">.
+A sample from this distribution can be taken by sampling a value <img src="https://latex.codecogs.com/svg.latex?U"> from the uniform distribution on <img src="https://latex.codecogs.com/svg.latex?\left[0,1\right]">, and then solving <img src="https://latex.codecogs.com/svg.latex?Q(t)=U"> for <img src="https://latex.codecogs.com/svg.latex?t">. If <img src="https://latex.codecogs.com/svg.latex?D=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I(T)\right)\right)">:
+
+TODO
