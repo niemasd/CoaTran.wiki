@@ -14,6 +14,12 @@ The cumulative density function is the following:
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}p(t)&=\int_{0}^{t}{\frac{N\left(N-1\right)}{2f\left(t_0+r\right)}\exp\left(-\int_{t_0}^{t_0+r}{\frac{N\left(N-1\right)}{2f(s)}ds}\right)}dr\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\end{align*}">
 
 # Constrained Coalescence
-Suppose that we know that all lineages must coalesce before time <img src="https://latex.codecogs.com/svg.latex?T"> (e.g. if <img src="https://latex.codecogs.com/svg.latex?T"> is the known time of infection of an individual, and we assume transmission is a complete bottleneck). If we condition <img src="https://latex.codecogs.com/svg.latex?P"> on this, the CDF becomes the following:
+Suppose that we know that all lineages must coalesce before time <img src="https://latex.codecogs.com/svg.latex?T"> (e.g. if <img src="https://latex.codecogs.com/svg.latex?T"> is the known time of infection of an individual, and we assume transmission is a complete bottleneck).
+
+## Cumulative Density Function (CDF)
+If we condition <img src="https://latex.codecogs.com/svg.latex?P"> on this, the CDF becomes the following:
 
 <img src="https://latex.codecogs.com/svg.latex?Q(t|T)=\begin{cases}\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(T\right)\right)\right)}&\text{if}~t%3CT-t_0\\1&\text{otherwise}\end{cases}">
+
+## Sampling
+A sample from this distribution can be taken by sampling a value <img src="https://latex.codecogs.com/svg.latex?U"> from the uniform distribution on <img src="https://latex.codecogs.com/svg.latex?\left[0,1\right]">, and then solving <img src="https://latex.codecogs.com/svg.latex?Q(t)=U"> for <img src="https://latex.codecogs.com/svg.latex?t">.
