@@ -3,3 +3,4 @@ Let <img src="https://latex.codecogs.com/svg.latex?f\colon\mathbb{R}\rightarrow\
 
 If there are <img src="https://latex.codecogs.com/svg.latex?N"> lineages at time <img src="https://latex.codecogs.com/svg.latex?t_0">, then the probability density function for the time until the first coalescence is the following:
 
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}p(t)&=\frac{N\left(N-1\right)}{2f\left(t_0+t\right)}\exp\left(-\int_{t_0}^{t_0+t}{\frac{N\left(N-1\right)}{2f(s)}}ds\right)\\&=\frac{N\left(N-1\right)}{2f\left(t_0+t\right)}\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\end{align*}">
