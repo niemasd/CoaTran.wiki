@@ -11,7 +11,7 @@ If there are <img src="https://latex.codecogs.com/svg.latex?N"> lineages at time
 ## Cumulative Density Function (CDF)
 The cumulative density function is the following:
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}p(t)&=\int_{0}^{t}{\frac{N\left(N-1\right)}{2f\left(t_0+r\right)}\exp\left(-\int_{t_0}^{t_0+r}{\frac{N\left(N-1\right)}{2f(s)}ds}\right)}dr\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\end{align*}">
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}P(t)&=\int_{0}^{t}{\frac{N\left(N-1\right)}{2f\left(t_0+r\right)}\exp\left(-\int_{t_0}^{t_0+r}{\frac{N\left(N-1\right)}{2f(s)}ds}\right)}dr\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\end{align*}">
 
 # Constrained Coalescence
 Suppose that we know that all lineages must coalesce before time <img src="https://latex.codecogs.com/svg.latex?T"> (e.g. if <img src="https://latex.codecogs.com/svg.latex?T"> is the known time of infection of an individual, and we assume transmission is a complete bottleneck).
@@ -27,4 +27,12 @@ A sample from this distribution can be taken by sampling a value <img src="https
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}U&=\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{D}\\UD&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\\ln\left(1-UD\right)&=\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\\I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)&=I\left(t_0+t\right)\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)&=t_0+t\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)-t_0&=t\end{align*}">
 
 # Constant Effective Population Size
-Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be <img src="https://latex.codecogs.com/svg.latex?I(t)=\int_{0}^{t}{\frac{1}{f(s)}}ds=\int_{0}^{t}{\frac{1}{C}}ds=\frac{t}{C}">.
+Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
+
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{C}}ds\\&=\frac{t}{C}\end{align*}">
+
+Therefore, the CDF would be the following:
+
+<img src="https://latex.codecogs.com/svg.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{t_0}{C}-\frac{t_0+t}{C}\right)\right)\\&=1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)\end{align*}">
+
+Given that an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> has CDF <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20t\right)">, this is just an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda=\frac{N\left(N-1\right)}{2C}">.
