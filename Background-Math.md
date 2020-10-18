@@ -36,6 +36,9 @@ The PDF of the exponential distribution is <img src="https://latex.codecogs.com/
 
 The CDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
 
+## Truncated Exponential Distribution
+Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/svg.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/svg.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/svg.latex?\left[0,t\right)">?
+
 # Constant Effective Population Size
 Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
 
