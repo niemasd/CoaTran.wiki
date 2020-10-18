@@ -37,7 +37,7 @@ The PDF of the exponential distribution is <img src="https://latex.codecogs.com/
 The CDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
 
 ## Truncated Exponential Distribution
-Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/svg.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/svg.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/svg.latex?\left[0,t\right)">?
+Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/svg.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/svg.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/svg.latex?\left[0,t_e\right]"> for some constant <img src="https://latex.codecogs.com/svg.latex?t_e">?
 
 # Constant Effective Population Size
 Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
@@ -49,5 +49,3 @@ Therefore, the CDF would be the following:
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{t_0}{C}-\frac{t_0+t}{C}\right)\right)\\&=1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)\end{align*}">
 
 Given that an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> has CDF <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20t\right)">, this is just an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda=\frac{N\left(N-1\right)}{2C}">.
-
-For the 
