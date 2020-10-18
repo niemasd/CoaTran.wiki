@@ -39,7 +39,7 @@ The CDF of the exponential distribution is <img src="https://latex.codecogs.com/
 ## Truncated Exponential Distribution
 Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/svg.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/svg.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/svg.latex?\left[0,T\right]"> for some constant <img src="https://latex.codecogs.com/svg.latex?T">? The CDF would be the following:
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{cases}P(t|T)=\frac{1-\exp\left(-\lambda%20t\right)}{1-\exp\left(-\lambda%20T\right)}&\text{if}~t%3CT\\0&\text{otherwise}\end{cases}">
+<img src="https://latex.codecogs.com/svg.latex?\begin{cases}P(t|T)=\frac{P(t)}{P(T)}=\frac{1-\exp\left(-\lambda%20t\right)}{1-\exp\left(-\lambda%20T\right)}&\text{if}~t%3CT\\0&\text{otherwise}\end{cases}">
 
 # Constant Effective Population Size
 Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
