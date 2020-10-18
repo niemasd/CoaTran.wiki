@@ -32,13 +32,9 @@ The exponential distribution is the probability distribution of the time between
 ## Exponential Distribution Properties
 The mean of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{1}{\lambda}">, the median of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{\ln\left(2\right)}{\lambda}">, and the variance of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{1}{\lambda^2}">.
 
-The PDF of the exponential distribution is the following:
+The PDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?p(t)=\lambda\exp\left(-\lambda%20t\right)">.
 
-<img src="https://latex.codecogs.com/svg.latex?p(t)=\lambda\exp\left(-\lambda%20t\right)">
-
-The CDF of the exponential distribution is the following:
-
-TODO
+The CDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
 
 # Constant Effective Population Size
 Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
