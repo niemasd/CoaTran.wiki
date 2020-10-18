@@ -37,17 +37,17 @@ The PDF of the exponential distribution is <img src="https://latex.codecogs.com/
 The CDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
 
 ## Truncated Exponential Distribution
-Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/svg.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/svg.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/svg.latex?\left[0,T\right]"> for some constant <img src="https://latex.codecogs.com/svg.latex?T">? The CDF would be the following:
+Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/gif.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/gif.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/gif.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/gif.latex?\left[0,T\right]"> for some constant <img src="https://latex.codecogs.com/gif.latex?T">? The CDF would be the following:
 
-<img src="https://latex.codecogs.com/svg.latex?P(t%7CT)%3D%5Cbegin%7Bcases%7D%5Cfrac%7BP(t)%7D%7BP(T)%7D%3D%5Cfrac%7B1-%5Cexp%5Cleft(-%5Clambda%2520t%5Cright)%7D%7B1-%5Cexp%5Cleft(-%5Clambda%2520T%5Cright)%7D%26%5Ctext%7Bif%7D~t%253CT%5C%5C0%26%5Ctext%7Botherwise%7D%5Cend%7Bcases%7D">
+<img src="https://latex.codecogs.com/gif.latex?P(t|T)=\begin{cases}\frac{P(t)}{P(T)}=\frac{1-\exp\left(-\lambda t\right)}{1-\exp\left(-\lambda T\right)}&\text{if}~t<T\\0&\text{otherwise}\end{cases}">
 
 # Constant Effective Population Size
-Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
+Let <img src="https://latex.codecogs.com/gif.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{C}}ds\\&=\frac{t}{C}\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{C}}ds\\&=\frac{t}{C}\end{align*}">
 
 Therefore, the CDF would be the following:
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{t_0}{C}-\frac{t_0+t}{C}\right)\right)\\&=1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{t_0}{C}-\frac{t_0+t}{C}\right)\right)\\&=1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)\end{align*}">
 
-Given that an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> has CDF <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20t\right)">, this is just an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda=\frac{N\left(N-1\right)}{2C}">.
+Given that an exponential random variable with rate <img src="https://latex.codecogs.com/gif.latex?\lambda"> has CDF <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\lambda%20t\right)">, this is just an exponential random variable with rate <img src="https://latex.codecogs.com/gif.latex?\lambda=\frac{N\left(N-1\right)}{2C}">.
