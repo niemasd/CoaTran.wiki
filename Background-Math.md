@@ -1,40 +1,40 @@
 Much of this content was obtained from the [excellent write-up by Matthew Hall](https://github.com/olli0601/PANGEA.HIV.sim/blob/master/man/VirusTreeSimulator_maths.pdf).
 
 # General Coalescent Function
-Let <img src="https://latex.codecogs.com/svg.latex?f\colon\mathbb{R}\rightarrow\left[0,\infty\right)"> denote a function such that <img src="https://latex.codecogs.com/svg.latex?f(t)"> is the effective population size at time <img src="https://latex.codecogs.com/svg.latex?t">, where the timescale of <img src="https://latex.codecogs.com/svg.latex?t"> is in backwards time. Let <img src="https://latex.codecogs.com/svg.latex?I\colon\mathbb{R}\rightarrow\left[0,\infty\right)"> denote a function such that <img src="https://latex.codecogs.com/svg.latex?I(t)=\int_{0}^{t}{\frac{1}{f(s)}}ds"> is the intensity function, and suppose <img src="https://latex.codecogs.com/svg.latex?I"> has a calculable inverse <img src="https://latex.codecogs.com/svg.latex?I^{-1}\colon\left[0,\infty\right)\rightarrow\mathbb{R}">.
+Let <img src="https://latex.codecogs.com/gif.latex?f\colon\mathbb{R}\rightarrow\left[0,\infty\right)"> denote a function such that <img src="https://latex.codecogs.com/gif.latex?f(t)"> is the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t">, where the timescale of <img src="https://latex.codecogs.com/gif.latex?t"> is in backwards time. Let <img src="https://latex.codecogs.com/gif.latex?I\colon\mathbb{R}\rightarrow\left[0,\infty\right)"> denote a function such that <img src="https://latex.codecogs.com/gif.latex?I(t)=\int_{0}^{t}{\frac{1}{f(s)}}ds"> is the intensity function, and suppose <img src="https://latex.codecogs.com/gif.latex?I"> has a calculable inverse <img src="https://latex.codecogs.com/gif.latex?I^{-1}\colon\left[0,\infty\right)\rightarrow\mathbb{R}">.
 
 ## Probability Density Function (PDF)
-If there are <img src="https://latex.codecogs.com/svg.latex?N"> lineages at time <img src="https://latex.codecogs.com/svg.latex?t_0">, then the probability density function for the time until the first coalescence is the following:
+If there are <img src="https://latex.codecogs.com/gif.latex?N"> lineages at time <img src="https://latex.codecogs.com/gif.latex?t_0">, then the probability density function for the time until the first coalescence is the following:
 
-<img src="https://latex.codecogs.com/svg.latex?%5Cbegin%7Balign%2A%7Dp%28t%29%26%3D%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2f%5Cleft%28t_0%2Bt%5Cright%29%7D%5Cexp%5Cleft%28-%5Cint_%7Bt_0%7D%5E%7Bt_0%2Bt%7D%7B%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2f%28s%29%7D%7Dds%5Cright%29%5C%5C%26%3D%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2f%5Cleft%28t_0%2Bt%5Cright%29%7D%5Cexp%5Cleft%28%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2%7D%5Cleft%28I%5Cleft%28t_0%5Cright%29-I%5Cleft%28t_0%2Bt%5Cright%29%5Cright%29%5Cright%29%5Cend%7Balign%2A%7D">
+<img src="https://latex.codecogs.com/gif.latex?%5Cbegin%7Balign%2A%7Dp%28t%29%26%3D%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2f%5Cleft%28t_0%2Bt%5Cright%29%7D%5Cexp%5Cleft%28-%5Cint_%7Bt_0%7D%5E%7Bt_0%2Bt%7D%7B%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2f%28s%29%7D%7Dds%5Cright%29%5C%5C%26%3D%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2f%5Cleft%28t_0%2Bt%5Cright%29%7D%5Cexp%5Cleft%28%5Cfrac%7BN%5Cleft%28N-1%5Cright%29%7D%7B2%7D%5Cleft%28I%5Cleft%28t_0%5Cright%29-I%5Cleft%28t_0%2Bt%5Cright%29%5Cright%29%5Cright%29%5Cend%7Balign%2A%7D">
 
 ## Cumulative Density Function (CDF)
 The cumulative density function is the following:
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}P(t)&=\int_{0}^{t}{\frac{N\left(N-1\right)}{2f\left(t_0+r\right)}\exp\left(-\int_{t_0}^{t_0+r}{\frac{N\left(N-1\right)}{2f(s)}ds}\right)}dr\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=\int_{0}^{t}{\frac{N\left(N-1\right)}{2f\left(t_0+r\right)}\exp\left(-\int_{t_0}^{t_0+r}{\frac{N\left(N-1\right)}{2f(s)}ds}\right)}dr\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\end{align*}">
 
 # Constrained Coalescence
-Suppose that we know that all lineages must coalesce before time <img src="https://latex.codecogs.com/svg.latex?T"> (e.g. if <img src="https://latex.codecogs.com/svg.latex?T"> is the known time of infection of an individual, and we assume transmission is a complete bottleneck).
+Suppose that we know that all lineages must coalesce before time <img src="https://latex.codecogs.com/gif.latex?T"> (e.g. if <img src="https://latex.codecogs.com/gif.latex?T"> is the known time of infection of an individual, and we assume transmission is a complete bottleneck).
 
 ## Cumulative Density Function (CDF)
-If we condition <img src="https://latex.codecogs.com/svg.latex?P"> on this, the CDF becomes the following:
+If we condition <img src="https://latex.codecogs.com/gif.latex?P"> on this, the CDF becomes the following:
 
-<img src="https://latex.codecogs.com/svg.latex?P(t|T)=\begin{cases}\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(T\right)\right)\right)}&\text{if}~t%3CT-t_0\\1&\text{otherwise}\end{cases}">
+<img src="https://latex.codecogs.com/gif.latex?P(t|T)=\begin{cases}\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(T\right)\right)\right)}&\text{if}~t%3CT-t_0\\1&\text{otherwise}\end{cases}">
 
 ## Sampling
-A sample from this distribution can be taken by sampling a value <img src="https://latex.codecogs.com/svg.latex?U"> from the uniform distribution on <img src="https://latex.codecogs.com/svg.latex?\left[0,1\right]">, and then solving <img src="https://latex.codecogs.com/svg.latex?P(t)=U"> for <img src="https://latex.codecogs.com/svg.latex?t">. If <img src="https://latex.codecogs.com/svg.latex?D=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I(T)\right)\right)">:
+A sample from this distribution can be taken by sampling a value <img src="https://latex.codecogs.com/gif.latex?U"> from the uniform distribution on <img src="https://latex.codecogs.com/gif.latex?\left[0,1\right]">, and then solving <img src="https://latex.codecogs.com/gif.latex?P(t)=U"> for <img src="https://latex.codecogs.com/gif.latex?t">. If <img src="https://latex.codecogs.com/gif.latex?D=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I(T)\right)\right)">:
 
-<img src="https://latex.codecogs.com/svg.latex?\begin{align*}U&=\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{D}\\UD&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\\ln\left(1-UD\right)&=\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\\I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)&=I\left(t_0+t\right)\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)&=t_0+t\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)-t_0&=t\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}U&=\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{D}\\UD&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\\ln\left(1-UD\right)&=\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\\I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)&=I\left(t_0+t\right)\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)&=t_0+t\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)-t_0&=t\end{align*}">
 
 # Exponential Distribution Notes
-The exponential distribution is the probability distribution of the time between events in a Poisson point process with rate <img src="https://latex.codecogs.com/svg.latex?\lambda">.
+The exponential distribution is the probability distribution of the time between events in a Poisson point process with rate <img src="https://latex.codecogs.com/gif.latex?\lambda">.
 
 ## Exponential Distribution Properties
-The mean of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{1}{\lambda}">, the median of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{\ln\left(2\right)}{\lambda}">, and the variance of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{1}{\lambda^2}">.
+The mean of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?\frac{1}{\lambda}">, the median of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?\frac{\ln\left(2\right)}{\lambda}">, and the variance of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?\frac{1}{\lambda^2}">.
 
-The PDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?p(t)=\lambda\exp\left(-\lambda%20t\right)">.
+The PDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?p(t)=\lambda\exp\left(-\lambda%20t\right)">.
 
-The CDF of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
+The CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
 
 ## Truncated Exponential Distribution
 Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/gif.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/gif.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/gif.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/gif.latex?\left[0,T\right]"> for some constant <img src="https://latex.codecogs.com/gif.latex?T">? The CDF would be the following:
