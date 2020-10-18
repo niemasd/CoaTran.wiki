@@ -42,7 +42,7 @@ The PDF of the exponential distribution is <img src="https://latex.codecogs.com/
 
 The CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\lambda%20t\right)">.
 
-The inverse CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?t(P)=-\ln(1-P)">.
+The inverse CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?t(P)=-\frac{\ln(1-P)}{\lambda}">.
 
 ## Truncated Exponential Distribution
 Normally, the exponential distribution can have values in the range <img src="https://latex.codecogs.com/gif.latex?\left[0,\infty\right)">. What if we wanted to truncate the distribution at <img src="https://latex.codecogs.com/gif.latex?t">, i.e., sample values from an exponential distribution with rate <img src="https://latex.codecogs.com/gif.latex?\lambda"> but disregarding samples outside of the range <img src="https://latex.codecogs.com/gif.latex?\left[0,T\right]"> for some constant <img src="https://latex.codecogs.com/gif.latex?T">? The CDF would be the following:
