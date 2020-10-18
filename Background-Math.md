@@ -26,6 +26,20 @@ A sample from this distribution can be taken by sampling a value <img src="https
 
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}U&=\frac{1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)}{D}\\UD&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\\ln\left(1-UD\right)&=\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\\I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)&=I\left(t_0+t\right)\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)&=t_0+t\\I^{-1}\left(I\left(t_0\right)-\frac{2}{N\left(N-1\right)}\ln\left(1-UD\right)\right)-t_0&=t\end{align*}">
 
+# Exponential Distribution Notes
+The exponential distribution is the probability distribution of the time between events in a Poisson point process with rate <img src="https://latex.codecogs.com/svg.latex?\lambda">.
+
+## Exponential Distribution Properties
+The mean of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{1}{\lambda}">, the median of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{\ln\left(2\right)}{\lambda}">, and the variance of the exponential distribution is <img src="https://latex.codecogs.com/svg.latex?\frac{1}{\lambda^2}">.
+
+The PDF of the exponential distribution is the following:
+
+<img src="https://latex.codecogs.com/svg.latex?p(t)=\lambda\exp\left(-\lambda%20t\right)">
+
+The CDF of the exponential distribution is the following:
+
+TODO
+
 # Constant Effective Population Size
 Let <img src="https://latex.codecogs.com/svg.latex?f(t)=C"> denote the constant effective population size. The intensity function would be the following:
 
@@ -36,3 +50,5 @@ Therefore, the CDF would be the following:
 <img src="https://latex.codecogs.com/svg.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{t_0}{C}-\frac{t_0+t}{C}\right)\right)\\&=1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)\end{align*}">
 
 Given that an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda"> has CDF <img src="https://latex.codecogs.com/svg.latex?P(t)=1-\exp\left(-\lambda%20t\right)">, this is just an exponential random variable with rate <img src="https://latex.codecogs.com/svg.latex?\lambda=\frac{N\left(N-1\right)}{2C}">.
+
+For the 
