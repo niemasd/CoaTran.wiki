@@ -40,7 +40,7 @@ The mean of the exponential distribution is <img src="https://latex.codecogs.com
 
 The PDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?p(t)=\lambda\exp\left(-\lambda%20t\right)">.
 
-The CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\lambda%20x\right)">.
+The CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\lambda%20t\right)">.
 
 The inverse CDF of the exponential distribution is <img src="https://latex.codecogs.com/gif.latex?t(P)=-\ln(1-P)">.
 
