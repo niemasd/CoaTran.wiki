@@ -67,7 +67,7 @@ Given that an exponential random variable with rate <img src="https://latex.code
 # Exponential Effective Population Growth
 Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size upon infection, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?g">such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> after infection is <img src="https://latex.codecogs.com/gif.latex?f(t)=N_0\exp\left(gt\right)">. The intensity function would be the following:
 
-<img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{N_0\exp\left(gs\right)}}ds\\&=\frac{\exp\left(-g\right)}{N_0}\int_{0}^{t}{\exp\left(-s\right)}ds\\&=\frac{\exp\left(-g\right)}{N_0}\left(1-\exp\left(-t\right)\right)\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{N_0\exp\left(gs\right)}}ds\\&=\int_{0}^{t}{\frac{\exp\left(-gs\right)}{N_0}}ds\end{align*}">
 
 Therefore, the CDF would be the following:
 
