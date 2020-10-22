@@ -1,3 +1,5 @@
+Much of this content was obtained from the [excellent write-up by Matthew Hall](https://github.com/olli0601/PANGEA.HIV.sim/blob/master/man/VirusTreeSimulator_maths.pdf).
+
 Let <img src="https://latex.codecogs.com/gif.latex?f\colon\mathbb{R}\rightarrow\left[0,\infty\right)"> denote a function such that <img src="https://latex.codecogs.com/gif.latex?f(t)"> is the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t">, where the timescale of <img src="https://latex.codecogs.com/gif.latex?t"> is in backwards time. Let <img src="https://latex.codecogs.com/gif.latex?I\colon\mathbb{R}\rightarrow\left[0,\infty\right)"> denote a function such that <img src="https://latex.codecogs.com/gif.latex?I(t)=\int_{0}^{t}{\frac{1}{f(s)}}ds"> is the intensity function, and suppose <img src="https://latex.codecogs.com/gif.latex?I"> has a calculable inverse <img src="https://latex.codecogs.com/gif.latex?I^{-1}\colon\left[0,\infty\right)\rightarrow\mathbb{R}">.
 
 # Probability Density Function (PDF)
