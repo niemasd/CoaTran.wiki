@@ -1,5 +1,3 @@
-Much of this content was obtained from the [excellent write-up by Matthew Hall](https://github.com/olli0601/PANGEA.HIV.sim/blob/master/man/VirusTreeSimulator_maths.pdf).
-
 # Inverse Transform Sampling
 If we have a probability distribution with a CDF of <img src="https://latex.codecogs.com/gif.latex?P(x)"> and thus an inverse CDF of <img src="https://latex.codecogs.com/gif.latex?x(P)">, we can use [inverse transform sampling](https://en.wikipedia.org/wiki/Inverse_transform_sampling) to sample from the probability distribution distribution. Basically, we can do the following:
 1. Sample a value <img src="https://latex.codecogs.com/gif.latex?P"> uniformly from the range <img src="https://latex.codecogs.com/gif.latex?\left[0,1\right]">
