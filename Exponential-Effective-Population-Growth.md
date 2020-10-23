@@ -12,4 +12,4 @@ Thus, the effective population size function is <img src="https://latex.codecogs
 
 # Inverse CDF — *t*(*P*)
 
-<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=\text{TODO}\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)\left(1-\exp\left(rt\right)\right)}{2rN_0}\right)\\\exp\left(\frac{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)\left(1-\exp\left(rt\right)\right)}{2rN_0}\right)&=1-P\\\frac{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)\left(1-\exp\left(rt\right)\right)}{2rN_0}&=\ln\left(1-P\right)\\\1-\exp\left(rt\right)&=\frac{2rN_0\ln\left(1-P\right)}{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)}\\\exp\left(rt\right)&=1-\frac{2rN_0\ln\left(1-P\right)}{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)}\\rt&=\ln\left(1-\frac{2rN_0\ln\left(1-P\right)}{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)}\right)\\t\left(P\right)&=\frac{1}{r}\ln\left(1-\frac{2rN_0\ln\left(1-P\right)}{N\left(N-1\right)\exp\left(r\left(t_0-t_I\right)\right)}\right)\end{align*}">
