@@ -1,10 +1,10 @@
 Let <img src="https://latex.codecogs.com/gif.latex?f(t)=C"> denote the constant effective population size.
 
-# Intensity Function *I*(*t*)
+# Intensity Function — *I*(*t*)
 
 <img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{C}}ds\\&=\frac{t}{C}\end{align*}">
 
-# Cumulative Density Function (CDF) *P*(*t*)
+# Cumulative Density Function (CDF) — *P*(*t*)
 
 <img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{t_0}{C}-\frac{t_0+t}{C}\right)\right)\\&=1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)\end{align*}">
 
