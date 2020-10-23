@@ -4,7 +4,7 @@ Thus, the effective population size function is <img src="https://latex.codecogs
 
 # Intensity Function — *I*(*t*)
 
-<img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{N_0\exp\left(r\left(t_I-s\right)\right)}}ds\\&=\text{TODO}\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{N_0\exp\left(r\left(t_I-s\right)\right)}}ds\\&=\frac{1}{N_0}\int_{0}^{t}{\frac{1}{\exp\left(rt_I-rs\right)}}ds\\&=\frac{1}{N_0\exp\left(rt_I\right)}\int_{0}^{t}{\exp\left(rs\right)}\\&=\frac{\exp\left(rt\right)-1}{rN_0\exp\left(rt_I\right)}\end{align*}">
 
 # Cumulative Density Function (CDF) — *P*(*t*)
 
