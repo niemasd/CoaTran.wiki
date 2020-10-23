@@ -6,7 +6,7 @@ Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effe
 
 # Cumulative Density Function (CDF) — *P*(*t*)
 
-<img src="https://latex.codecogs.com/gif.latex?">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\frac{1-\exp\left(-gt_0\right)}{gN_0}-\frac{1-\exp\left(-g\left(t_0+t\right)\right)}{gN_0}\right)\right)\\&=1-\exp\left(\frac{\left(N-1\right)\left(\exp\left(-g\left(t_0+t\right)\right)-\exp\left(-gt_0\right)\right)}{2gN_0}\right)\end{align*}">
 
 # Inverse CDF — *t*(*P*)
 
