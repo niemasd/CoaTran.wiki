@@ -1,5 +1,7 @@
 Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size upon infection, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?g">such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(gt\right)">, where <img src="https://latex.codecogs.com/gif.latex?t"> is "time after initial infection time <img src="https://latex.codecogs.com/gif.latex?t_I">". In implementation, I need to make sure to pass in "time after initial infection time", i.e., current time minus <img src="https://latex.codecogs.com/gif.latex?t_I">.
 
+I THINK THE BELOW ARE WRONG. *f*(*t*) NEEDS TO BE BACKWARDS IN TIME
+
 # Intensity Function — *I*(*t*)
 
 <img src="https://latex.codecogs.com/gif.latex?\begin{align*}I(t)&=\int_{0}^{t}{\frac{1}{f(s)}}ds\\&=\int_{0}^{t}{\frac{1}{N_0\exp\left(gs\right)}}ds\\&=\frac{1-\exp\left(-gt\right)}{gN_0}\end{align*}">
