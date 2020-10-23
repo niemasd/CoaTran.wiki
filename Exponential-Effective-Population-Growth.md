@@ -1,4 +1,4 @@
-Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size upon infection, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?g">such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t\ge%20t_I"> is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(g\left(t-t_I\right)\right)">, where <img src="https://latex.codecogs.com/gif.latex?t_I"> is the time of infection.
+Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size upon infection, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?g">such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(gt\right)">, where <img src="https://latex.codecogs.com/gif.latex?t"> is "time after initial infection time <img src="https://latex.codecogs.com/gif.latex?t_I">".
 
 FIX EVERYTHING BELOW THIS BASED ON MY UPDATED f(t)!!!
 
