@@ -1,4 +1,6 @@
-Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size upon infection, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?g">such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> after infection is <img src="https://latex.codecogs.com/gif.latex?f(t)=N_0\exp\left(gt\right)">.
+Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size upon infection, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?g">such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> after infection is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(gt\right)">, meaning the effective population size <img src="https://latex.codecogs.com/gif.latex?t"> time in the past would be <img src="https://latex.codecogs.com/gif.latex?f(t)=N_0\exp\left(-g\left(t-t_0\right)\right)">
+
+FIX EVERYTHING BELOW THIS BASED ON MY UPDATED f(t)!!!
 
 # Intensity Function — *I*(*t*)
 
