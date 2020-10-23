@@ -8,7 +8,7 @@ Thus, the effective population size function is <img src="https://latex.codecogs
 
 # Cumulative Density Function (CDF) — *P*(*t*)
 
-<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(\left(\frac{\exp\left(rt_0\right)-1}{rN_0\exp\left(rt_I\right)}\right)-\left(\frac{\exp\left(r\left(t_0+t\right)\right)-1}{rN_0\exp\left(rt_I\right)}\right)\right)\right)\\&=\text{TODO}\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(\frac{N\left(N-1\right)}{2}\left(I\left(t_0\right)-I\left(t_0+t\right)\right)\right)\\&=\text{TODO}\end{align*}">
 
 # Inverse CDF — *t*(*P*)
 
