@@ -4,6 +4,11 @@ THIS MIGHT HELP PUT THAT INTO CONTEXT: https://github.com/beast-dev/beast-mcmc/b
 
 Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size at the time of infection <img src="https://latex.codecogs.com/gif.latex?t_I">, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?r"> such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?\tau"> after infection (i.e., at forward time <img src="https://latex.codecogs.com/gif.latex?t_I+\tau">) is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(r\tau\right)">.
 
+# Cumulative Density Function (CDF) — *P*(*t*)
+The CDF of the next arrival time is <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\int_{x=0}^{t}{\lambda(x)}\right)">. For this problem:
+
+TODO
+
 # I THINK EVERYTHING BELOW NEEDS TO BE FIXED. NEED TO READ GRIFFITHS & TAVARE (1994)!!!
 
 Thus, the effective population size function is <img src="https://latex.codecogs.com/gif.latex?f(t)=N_0\exp\left(r\left(t_I-t\right)\right)">.
