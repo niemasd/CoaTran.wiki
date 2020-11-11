@@ -2,7 +2,7 @@ THIS MIGHT BE HELPFUL: https://github.com/beast-dev/beast-mcmc/blob/f62cf395998c
 
 THIS MIGHT HELP PUT THAT INTO CONTEXT: https://github.com/beast-dev/beast-mcmc/blob/master/src/dr/evolution/coalescent/CoalescentSimulator.java#L146
 
-Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size at the time of infection <img src="https://latex.codecogs.com/gif.latex?t_I">, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?r"> such that the effective population size at time <img src="https://latex.codecogs.com/gif.latex?\tau"> after infection (i.e., at forward time <img src="https://latex.codecogs.com/gif.latex?t_I+\tau">) is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(r\tau\right)">.
+Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size at the time of infection <img src="https://latex.codecogs.com/gif.latex?t_I">, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?r"> such that the effective population size at current time <img src="https://latex.codecogs.com/gif.latex?\tau"> (i.e., time <img src="https://latex.codecogs.com/gif.latex?\tau-t_I"> after infection) is <img src="https://latex.codecogs.com/gif.latex?S(\tau)=N_0\exp\left(r\left(\tau-t_I\right)\right)">.
 
 # Cumulative Density Function (CDF) — *P*(*t*)
 The CDF of the next arrival time is <img src="https://latex.codecogs.com/gif.latex?P(t)=1-\exp\left(-\int_{x=0}^{t}{\lambda(x)}\right)">. For this problem:
