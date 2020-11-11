@@ -1,7 +1,3 @@
-THIS MIGHT BE HELPFUL: https://github.com/beast-dev/beast-mcmc/blob/f62cf395998ce1cd0538412177a13e672f96e9ac/src/dr/evolution/coalescent/ExponentialBSPGrowth.java#L38
-
-THIS MIGHT HELP PUT THAT INTO CONTEXT: https://github.com/beast-dev/beast-mcmc/blob/master/src/dr/evolution/coalescent/CoalescentSimulator.java#L146
-
 Let <img src="https://latex.codecogs.com/gif.latex?S_0"> denote the initial effective population size at the time of infection <img src="https://latex.codecogs.com/gif.latex?\tau_I">, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?r"> such that the effective population size at current time <img src="https://latex.codecogs.com/gif.latex?\tau"> (i.e., time <img src="https://latex.codecogs.com/gif.latex?\tau-\tau_I"> after infection) is <img src="https://latex.codecogs.com/gif.latex?S(\tau)=S_0\exp\left(r\left(\tau-\tau_I\right)\right)">.
 
 # Cumulative Density Function (CDF) — *P*(*t*)
