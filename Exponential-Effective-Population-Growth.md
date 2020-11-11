@@ -7,7 +7,7 @@ Let <img src="https://latex.codecogs.com/gif.latex?S_0"> denote the initial effe
 # Cumulative Density Function (CDF) — *P*(*t*)
 Remember that the current time is <img src="https://latex.codecogs.com/gif.latex?\tau">, and <img src="https://latex.codecogs.com/gif.latex?t\le\tau-\tau_I"> is backward time from <img src="https://latex.codecogs.com/gif.latex?\tau">. Thus, the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> is <img src="https://latex.codecogs.com/gif.latex?S_0\exp\left(r\left(\tau-\tau_I-t\right)\right)">. The CDF of the next arrival time is as follows:
 
-<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(-\int_{x=0}^{t}{\frac{N\left(N-1\right)}{2S_0\exp\left(r\left(\tau-\tau_I-x\right)\right)}}\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)}{2S_0}\int_{x=0}^{t}{\exp\left(r\left(x+\tau_I-\tau\right)\right)}\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)}{2S_0}\cdot\frac{\exp\left(r\left(\tau_I-\tau\right)\right)}{r}\exp\left(rt-1\right)\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(\tau_I-\tau\right)\right)}{2rS_0}\exp\left(rt-1\right)\right)\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(-\int_{x=0}^{t}{\frac{N\left(N-1\right)}{2S_0\exp\left(r\left(\tau-\tau_I-x\right)\right)}}\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)}{2S_0}\int_{x=0}^{t}{\exp\left(r\left(x+\tau_I-\tau\right)\right)}\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)}{2S_0}\cdot\frac{\exp\left(r\left(\tau_I-\tau\right)\right)}{r}\exp\left(rt-1\right)\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)\end{align*}">
 
 # Inverse CDF — *t*(*P*)
 
