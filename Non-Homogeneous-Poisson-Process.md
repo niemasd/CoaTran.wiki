@@ -2,3 +2,5 @@ The [non-homogeneous Poisson process](https://en.wikipedia.org/wiki/Poisson_poin
 
 # NHPP Arrival Time Properties
 The PDF of the arrival time of an NHPP is <img src="https://latex.codecogs.com/gif.latex?\lambda(t)\exp\left(-\int_{x=0}^{t}{\lambda(x)}\right)">.
+
+The CDF of the arrival time of an NHPP is <img src="https://latex.codecogs.com/gif.latex?1-\exp\left(-\int_{x=0}^{t}{\lambda(x)}\right)">.
