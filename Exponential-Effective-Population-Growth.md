@@ -7,6 +7,8 @@ Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effe
 # Cumulative Density Function (CDF) — *P*(*t*)
 Remember that the current time is <img src="https://latex.codecogs.com/gif.latex?\tau">, and <img src="https://latex.codecogs.com/gif.latex?t\le\tau-\tau_I"> is backward time from <img src="https://latex.codecogs.com/gif.latex?\tau">. Thus, the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(r\left(\tau-\tau_I-t\right)\right)">. The CDF of the next arrival time is as follows:
 
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t)&=1-\exp\left(-\int_{x=0}^{t}{\frac{N\left(N-1\right)}{2N_0\exp\left(r\left(\tau-\tau_I-x\right)\right)}}\right)\\&=1-\exp\left(-\frac{N\left(N-1\right)}{2N_0}\int_{x=0}^{t}{\exp\left(r\left(x+\tau_I-\tau\right)\right)}\right)\end{align*}">
+
 TODO
 
 # I THINK EVERYTHING BELOW NEEDS TO BE FIXED. NEED TO READ GRIFFITHS & TAVARE (1994)!!!
