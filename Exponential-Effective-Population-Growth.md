@@ -11,4 +11,4 @@ Remember that the current time is <img src="https://latex.codecogs.com/gif.latex
 
 # Inverse CDF — *t*(*P*)
 
-TODO
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P&=1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)\\\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)&=1-P\\-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}&=\ln\left(1-P\right)\\\exp\left(r\left(t+\tau_I-\tau\right)-1\right)&=-\frac{2rS_0\ln\left(1-P\right)}{N\left(N-1\right)}\\r\left(t+\tau_I-\tau\right)-1&=\ln\left(-\frac{2rS_0\ln\left(1-P\right)}{N\left(N-1\right)}\right)\\r\left(t+\tau_I-\tau\right)&=\ln\left(-\frac{2rS_0\ln\left(1-P\right)}{N\left(N-1\right)}\right)+1\\t+\tau_I-\tau&=\frac{\ln\left(-\frac{2rS_0\ln\left(1-P\right)}{N\left(N-1\right)}\right)+1}{r}\\t(P)&=\frac{\ln\left(-\frac{2rS_0\ln\left(1-P\right)}{N\left(N-1\right)}\right)+1}{r}+\tau-\tau_I\end{align*}">
