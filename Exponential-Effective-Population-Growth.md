@@ -5,7 +5,7 @@ THIS MIGHT HELP PUT THAT INTO CONTEXT: https://github.com/beast-dev/beast-mcmc/b
 Let <img src="https://latex.codecogs.com/gif.latex?N_0"> denote the initial effective population size at the time of infection <img src="https://latex.codecogs.com/gif.latex?\tau_I">, and assume that the effective population size grows exponentially with growth rate <img src="https://latex.codecogs.com/gif.latex?r"> such that the effective population size at current time <img src="https://latex.codecogs.com/gif.latex?\tau"> (i.e., time <img src="https://latex.codecogs.com/gif.latex?\tau-\tau_I"> after infection) is <img src="https://latex.codecogs.com/gif.latex?S(\tau)=N_0\exp\left(r\left(\tau-\tau_I\right)\right)">.
 
 # Cumulative Density Function (CDF) — *P*(*t*)
-Remember that the current time is <img src="https://latex.codecogs.com/gif.latex?\tau">, and <img src="https://latex.codecogs.com/gif.latex?t\le\tau-\tau_I"> is backward time from <img src="https://latex.codecogs.com/gif.latex?\tau">. The CDF of the next arrival time is as follows:
+Remember that the current time is <img src="https://latex.codecogs.com/gif.latex?\tau">, and <img src="https://latex.codecogs.com/gif.latex?t\le\tau-\tau_I"> is backward time from <img src="https://latex.codecogs.com/gif.latex?\tau">. Thus, the effective population size at time <img src="https://latex.codecogs.com/gif.latex?t"> is <img src="https://latex.codecogs.com/gif.latex?N_0\exp\left(r\left(\tau-\tau_I-t\right)\right)">. The CDF of the next arrival time is as follows:
 
 TODO
 
