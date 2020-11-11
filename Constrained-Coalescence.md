@@ -3,7 +3,7 @@ In general, if I have a probability distribution in the domain <img src="https:/
 
 <img src="https://latex.codecogs.com/gif.latex?F\left(x|a,b\right)=\frac{F(x)-F(a)}{F(b)-F(a)}">
 
-We could sample from this distribution via Inverse Transform Sampling.
+We could sample from this distribution via [Inverse Transform Sampling](Inverse-Transform-Sampling).
 
 # Constrained Coalescence
 Suppose that we know that all lineages must coalesce before time <img src="https://latex.codecogs.com/gif.latex?T"> (e.g. if <img src="https://latex.codecogs.com/gif.latex?T"> is the known time of infection of an individual, and we assume transmission is a complete bottleneck).
