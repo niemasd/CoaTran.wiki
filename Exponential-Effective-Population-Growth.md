@@ -12,4 +12,4 @@ Remember that the current time is <img src="https://latex.codecogs.com/gif.latex
 
 # Constrained Coalescence
 ## Cumulative Density Function (CDF) — *P*(*t*|*T*)
-<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P(t|T)&=\frac{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}\end{align*}">
+<img src="https://latex.codecogs.com/gif.latex?P(t|T)=\frac{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}">
