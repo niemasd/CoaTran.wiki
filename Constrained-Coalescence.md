@@ -1,7 +1,7 @@
 # Truncated Distributions
 In general, if I have a probability distribution in the domain <img src="https://latex.codecogs.com/gif.latex?x\in\left[-\infty,\infty\right]"> with Cumulative Density Function (CDF) <img src="https://latex.codecogs.com/gif.latex?P(x)">, if we were to restrict the domain to be <img src="https://latex.codecogs.com/gif.latex?x\in\left(a,b\right]">, the CDF of the resulting distribution would be as follows:
 
-<img src="https://latex.codecogs.com/gif.latex?F\left(x|a,b\right)=\frac{F(x)-F(a)}{F(b)-F(a)}">
+<img src="https://latex.codecogs.com/gif.latex?P\left(x|a,b\right)=\frac{P(x)-P(a)}{P(b)-P(a)}">
 
 We could sample from this distribution via [Inverse Transform Sampling](Inverse-Transform-Sampling).
 
