@@ -17,4 +17,4 @@ Equivalently, there are <img src="https://latex.codecogs.com/gif.latex?\binom{N}
 # Constrained Coalescence
 The time of the next coalescent event is an exponential random variable with rate <img src="https://latex.codecogs.com/gif.latex?\lambda=\frac{N\left(N-1\right)}{2C}">. If we knew that coalescence must happen before time <img src="https://latex.codecogs.com/gif.latex?T">, the result would simply be a truncated exponential random variable with the same rate. The CDF would thus be the following:
 
-<img src="https://latex.codecogs.com/gif.latex?\lambda=P(t|T)=\frac{1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)}{1-\exp\left(\frac{-TN\left(N-1\right)}{2C}\right)}">
+<img src="https://latex.codecogs.com/gif.latex?P(t|T)=\frac{1-\exp\left(\frac{-tN\left(N-1\right)}{2C}\right)}{1-\exp\left(\frac{-TN\left(N-1\right)}{2C}\right)}">
