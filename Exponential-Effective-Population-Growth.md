@@ -13,3 +13,7 @@ Remember that the current time is <img src="https://latex.codecogs.com/gif.latex
 # Constrained Coalescence
 ## Cumulative Density Function (CDF) — *P*(*t*|*T*)
 <img src="https://latex.codecogs.com/gif.latex?P(t|T)=\frac{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}">
+
+## Inverse CDF — *t*(*P*|*T*)
+<img src="https://latex.codecogs.com/gif.latex?\begin{align*}P&=\frac{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}{1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)}\\P\left(1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)\right)&=1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)\\\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}\right)&=1-P\left(1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)\right)\\-\frac{N\left(N-1\right)\exp\left(r\left(t+\tau_I-\tau\right)-1\right)}{2rS_0}&=\ln\left(1-P\left(1-\exp\left(-\frac{N\left(N-1\right)\exp\left(r\left(T+\tau_I-\tau\right)-1\right)}{2rS_0}\right)\right)\right)\\\end{align*}">
+TODO
